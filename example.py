@@ -1,3 +1,4 @@
+#initial program    
 print("hello world")
 while True: 
     try:
@@ -11,3 +12,6 @@ for i in range(1,x+1):
     print(hex(i))
  
 
+#first edit
+
+print("Sebastian Concha - 000976306, was here")
